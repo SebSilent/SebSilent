@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" role="img" aria-label="Sebastián, agent systems engineer">
+  <rect width="1200" height="220" rx="10" fill="#12171a"/>
+  <rect x="1" y="1" width="1198" height="218" rx="9" fill="none" stroke="rgba(88,183,171,.38)"/>
+  <rect x="64" y="72" width="76" height="76" rx="8" fill="none" stroke="rgba(88,183,171,.55)"/>
+  <text x="102" y="126" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="600" fill="#7fd4c9">S</text>
+  <text x="178" y="112" font-family="Georgia, 'Times New Roman', serif" font-size="42" fill="#e6ecea">Sebastián</text>
+  <text x="180" y="148" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" letter-spacing="2.5" fill="#58b7ab">AGENT SYSTEMS · AGENT INFRASTRUCTURE · EVALUATION</text>
+  <text x="1136" y="186" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" fill="#747f7a">sebsilent.github.io · github.com/SebSilent</text>
+  <rect x="0" y="0" width="1200" height="4" rx="0" fill="#58b7ab" fill-opacity=".65"/>
+</svg>
