@@ -43,7 +43,7 @@
 
 把 Bonsai 的 desk 协议加固到比契约更小的模型上，同时设计 Droso 一直要求的那个实验：一种表示“不存在”的方法，让一次拒绝背后是一份清单，而不是一个比值。在智利圣地亚哥（UTC-3）独立工作，完全远程。
 
-[sebsilent.dev](https://sebsilent.dev/) · ssilent@protonmail.com
+[sebsilent.dev](https://sebsilent.dev/) · ssilent@protonmail.com · [English](README.md)
 
 ---
 

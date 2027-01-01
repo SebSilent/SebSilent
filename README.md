@@ -43,7 +43,7 @@ A firing-rate simulation over a measured subgraph of the real Drosophila connect
 
 Hardening the Bonsai desk protocol for models smaller than the contract, and designing the experiment Droso keeps asking for: a way to represent absence so a refusal has an inventory behind it instead of a ratio. Working independently from Santiago, Chile (UTC-3), fully remote.
 
-[SebSilent.dev](https://sebsilent.github.io/) · ssilent@protonmail.com
+[SebSilent.dev](https://sebsilent.github.io/) · ssilent@protonmail.com · [简体中文](https://sebsilent.dev/zh-cn/)
 
 ---
 
