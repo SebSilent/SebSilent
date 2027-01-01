@@ -1,4 +1,4 @@
-**English** | [简体中文](README.zh-CN.md)
+[**English**](README.md) | **简体中文** | [Español](README.es.md)
 
 <div align="center">
 <img src="assets/banner.svg" alt="Sebastián · 智能体系统 · 智能体基础设施 · 评测" width="100%">
